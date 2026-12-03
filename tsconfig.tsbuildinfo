@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/types.ts","./src/components/BackLink.tsx","./src/components/ChapterHeader.tsx","./src/components/Flashcard.tsx","./src/lib/progress.ts","./src/pages/ChapterList.tsx","./src/pages/Study.tsx","./src/pages/WordList.tsx"],"version":"5.9.3"}

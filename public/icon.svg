@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" fill="#ffd23f"/>
+  <rect x="92" y="132" width="300" height="300" rx="10" fill="#000"/>
+  <rect x="120" y="92" width="300" height="300" rx="10" fill="#3a86ff" stroke="#000" stroke-width="22"/>
+  <text x="270" y="300" font-family="'Noto Sans JP','Hiragino Sans','Yu Gothic',sans-serif" font-weight="900" font-size="190" text-anchor="middle" fill="#fff" stroke="#000" stroke-width="10" paint-order="stroke">語</text>
+</svg>

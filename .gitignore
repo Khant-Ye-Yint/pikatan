@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.venv/
+# Source book and intermediate extraction output: copyrighted / large, never commit
+*.pdf
+data/raw.json
